@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">KLAUS</string>
+    <string name="accessibility_description">Optional voice-directed screen interactions. Only enable if you trust KLAUS.</string>
+</resources>
